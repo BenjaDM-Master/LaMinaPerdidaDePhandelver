@@ -1,0 +1,183 @@
+/* ==========================================================================
+   Bestiario de Campaña — estilos. Paleta: dorado y marrón, igual que la tienda y el menú de inicio (variables --bz-*).
+   ========================================================================== */
+.bestiary-window {
+  --bz-bg: #16120d;
+  --bz-panel: #211b13;
+  --bz-panel-2: #2c2418;
+  --bz-line: #4a3b22;
+  --bz-accent: #d4a937;
+  --bz-accent-soft: rgb(212 169 55 / 0.28);
+  --bz-text: #eadfc4;
+  --bz-muted: #a99d82;
+}
+.bestiary-window .window-content { padding: 0; overflow: hidden; background: var(--bz-bg); color: var(--bz-text); container-type: inline-size; }
+.bestiary-window .bestiary-root { display: flex; flex-direction: column; height: 100%; min-height: 0; }
+
+/* Cabecera */
+.bestiary-window .bestiary-head {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 0.8rem 1.4rem;
+  padding: 0.7rem 1rem; background: linear-gradient(180deg, #2a1f10, var(--bz-bg));
+  border-bottom: 2px solid var(--bz-accent);
+}
+.bestiary-window .bestiary-title { margin: 0; padding: 0; border: none; font-size: 1.5rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--bz-accent); }
+.bestiary-window .bestiary-progress { display: flex; flex-direction: column; gap: 0.2rem; min-width: 9rem; font-size: 0.8rem; color: var(--bz-muted); }
+.bestiary-window .bestiary-progress-bar { display: block; height: 6px; background: var(--bz-panel-2); border: 1px solid var(--bz-line); border-radius: 3px; overflow: hidden; }
+.bestiary-window .bestiary-progress-bar i { display: block; height: 100%; background: linear-gradient(90deg, #8a6a2c, var(--bz-accent)); }
+.bestiary-window .bestiary-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; margin-left: auto; }
+.bestiary-window .bestiary-search-wrap, .bestiary-window .bestiary-sort-wrap { display: flex; align-items: center; gap: 0.4rem; color: var(--bz-muted); }
+.bestiary-window input[type="search"], .bestiary-window select {
+  color: var(--bz-text); background: var(--bz-panel-2); border: 1px solid var(--bz-line); border-radius: 4px;
+}
+.bestiary-window .bestiary-search { width: 14rem; }
+.bestiary-window button { color: var(--bz-text); background: var(--bz-panel-2); border: 1px solid var(--bz-line); }
+.bestiary-window button:hover { border-color: var(--bz-accent); box-shadow: 0 0 8px var(--bz-accent-soft); }
+.bestiary-window .bestiary-tools button.icon { width: 2rem; height: 2rem; padding: 0; }
+
+/* Cuerpo: tipos | fichas | detalle */
+.bestiary-window .bestiary-body { display: grid; grid-template-columns: 13rem minmax(0, 1fr) 22rem; flex: 1; min-height: 0; }
+.bestiary-window .bestiary-types { display: flex; flex-direction: column; gap: 0.2rem; padding: 0.6rem; overflow-y: auto; background: var(--bz-panel); border-right: 1px solid var(--bz-line); }
+.bestiary-window .bestiary-type {
+  display: flex; align-items: center; gap: 0.6rem; width: 100%; padding: 0.45rem 0.6rem; text-align: left;
+  background: transparent; border: 1px solid transparent; border-left: 3px solid transparent; border-radius: 4px; color: var(--bz-muted);
+}
+.bestiary-window .bestiary-type i { width: 1.2rem; text-align: center; }
+.bestiary-window .bestiary-type-label { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bestiary-window .bestiary-type em { font-style: normal; font-size: 0.75rem; padding: 0 0.4rem; border-radius: 999px; background: var(--bz-panel-2); }
+.bestiary-window .bestiary-type.active { color: var(--bz-text); background: var(--bz-panel-2); border-left-color: var(--bz-accent); }
+.bestiary-window .bestiary-type.active i { color: var(--bz-accent); }
+
+/* Cuadrícula */
+.bestiary-window .bestiary-grid { min-height: 0; overflow-y: auto; padding: 0.4rem 0.9rem 1rem; }
+.bestiary-window .bestiary-count { margin: 0.3rem 0 0.6rem; font-size: 0.8rem; color: var(--bz-muted); }
+.bestiary-window .bestiary-cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); gap: 0.7rem; }
+.bestiary-window .bestiary-card {
+  position: relative; display: block; width: 100%; aspect-ratio: 3 / 4; padding: 0; overflow: hidden;
+  border: 1px solid var(--bz-line); border-radius: 6px; background: #000; cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.bestiary-window .bestiary-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: none; }
+.bestiary-window .bestiary-card:hover { transform: translateY(-3px); border-color: var(--bz-accent); }
+.bestiary-window .bestiary-card.selected { border-color: var(--bz-accent); box-shadow: 0 0 0 2px var(--bz-accent), 0 0 16px var(--bz-accent-soft); }
+.bestiary-window .bestiary-card-name {
+  position: absolute; left: 0; right: 0; bottom: 0; padding: 1.4rem 0.4rem 0.4rem;
+  font-size: 0.9rem; font-weight: bold; text-align: center; color: var(--bz-text);
+  background: linear-gradient(to top, rgb(0 0 0 / 0.92), transparent);
+}
+.bestiary-window .bestiary-card-cr {
+  position: absolute; top: 0.3rem; right: 0.3rem; padding: 0 0.4rem; font-size: 0.7rem;
+  color: var(--bz-accent); background: rgb(0 0 0 / 0.7); border: 1px solid var(--bz-line); border-radius: 999px;
+}
+.bestiary-window .bestiary-card-lock { position: absolute; top: 0.4rem; left: 0.4rem; color: var(--bz-muted); text-shadow: 0 0 4px #000; }
+/* Criatura desconocida: silueta */
+.bestiary-window .bestiary-card.is-unknown img, .bestiary-window .bestiary-portrait.is-unknown img { filter: brightness(0) invert(0.1); }
+.bestiary-window .bestiary-card.is-unknown { cursor: help; }
+.bestiary-window .bestiary-card.is-unknown .bestiary-card-name { color: var(--bz-muted); letter-spacing: 0.2em; }
+.bestiary-window .bestiary-card.is-hidden-gm { border-style: dashed; opacity: 0.75; }
+
+/* Detalle */
+.bestiary-window .bestiary-detail { min-height: 0; overflow-y: auto; padding: 1rem; background: var(--bz-panel); border-left: 1px solid var(--bz-line); }
+.bestiary-window .bestiary-portrait {
+  aspect-ratio: 1 / 1; margin-bottom: 0.8rem; overflow: hidden; background: #000;
+  border: 2px solid var(--bz-accent); border-radius: 8px; box-shadow: 0 0 22px var(--bz-accent-soft);
+}
+.bestiary-window .bestiary-portrait img { width: 100%; height: 100%; object-fit: cover; border: none; display: block; }
+.bestiary-window .bestiary-name { margin: 0; padding: 0; border: none; font-size: 1.6rem; line-height: 1.15; color: var(--bz-text); }
+.bestiary-window .bestiary-size { margin: 0.15rem 0 0.6rem; font-size: 0.85rem; font-style: italic; letter-spacing: 0.16em; text-transform: uppercase; color: var(--bz-accent); }
+.bestiary-window .bestiary-tags { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0 0 0.7rem; }
+.bestiary-window .bestiary-tag { padding: 0.1rem 0.55rem; font-size: 0.78rem; color: var(--bz-muted); border: 1px solid var(--bz-line); border-radius: 999px; }
+.bestiary-window .bestiary-gm-note { margin: 0 0 0.6rem; font-size: 0.78rem; color: var(--bz-accent); }
+.bestiary-window .bestiary-desc { padding-top: 0.7rem; border-top: 1px solid var(--bz-line); }
+.bestiary-window .bestiary-desc p { margin: 0; white-space: pre-wrap; line-height: 1.5; }
+.bestiary-window .bestiary-desc.is-hint p { color: var(--bz-muted); font-style: italic; }
+.bestiary-window .bestiary-empty { margin: 2rem 0; text-align: center; color: var(--bz-muted); font-style: italic; }
+
+/* Ventana estrecha: el detalle pasa debajo y los tipos se vuelven una fila */
+@container (max-width: 880px) {
+  .bestiary-window .bestiary-body { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr) minmax(0, 1fr); }
+  .bestiary-window .bestiary-types { flex-direction: row; overflow-x: auto; overflow-y: hidden; border-right: none; border-bottom: 1px solid var(--bz-line); }
+  .bestiary-window .bestiary-type { width: auto; white-space: nowrap; }
+  .bestiary-window .bestiary-detail { border-left: none; border-top: 1px solid var(--bz-line); }
+}
+
+/* ==========================================================================
+   Gestor y editor (colores nativos de Foundry; solo maquetación)
+   ========================================================================== */
+
+
+/* ==========================================================================
+   Información de Campaña: subpestañas, datos y extras
+   ========================================================================== */
+.bestiary-window .bestiary-cats { display: flex; flex-wrap: wrap; gap: 0.25rem; padding: 0.4rem 1rem 0; background: var(--bz-bg); border-bottom: 1px solid var(--bz-line); }
+.bestiary-window .bestiary-cat {
+  display: flex; align-items: center; gap: 0.45rem; padding: 0.45rem 1rem; font-size: 0.95rem; letter-spacing: 0.06em; text-transform: uppercase;
+  color: var(--bz-muted); background: transparent; border: 1px solid transparent; border-bottom: none; border-radius: 8px 8px 0 0;
+}
+.bestiary-window .bestiary-cat:hover { color: var(--bz-text); background: var(--bz-panel); box-shadow: none; }
+.bestiary-window .bestiary-cat.active { color: var(--bz-accent); background: var(--bz-panel-2); border-color: var(--bz-line); box-shadow: inset 0 3px 0 var(--bz-accent); }
+.bestiary-window .bestiary-cat em { font-style: normal; font-size: 0.75rem; padding: 0 0.4rem; border-radius: 999px; background: var(--bz-bg); color: var(--bz-muted); }
+
+.bestiary-window .bestiary-rows { margin: 0 0 0.8rem; }
+.bestiary-window .bestiary-row { display: grid; grid-template-columns: minmax(5rem, 38%) 1fr; gap: 0.6rem; padding: 0.25rem 0; border-bottom: 1px dotted var(--bz-line); font-size: 0.88rem; }
+.bestiary-window .bestiary-row dt { color: var(--bz-accent); letter-spacing: 0.04em; text-transform: uppercase; font-size: 0.72rem; align-self: center; }
+.bestiary-window .bestiary-row dd { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.bestiary-window .bestiary-extras-title { margin: 0.9rem 0 0.3rem; padding: 0 0 0.2rem; border: none; border-bottom: 1px solid var(--bz-line); font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--bz-accent); }
+
+
+
+/* ==========================================================================
+   Tema dorado/marrón (a juego con la tienda y el menú de inicio): pergamino, serif y marcos dorados
+   ========================================================================== */
+.bestiary-window {
+  --bz-gold-hi: #f0cb6b;
+  --bz-font-title: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --bz-texture: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .55  0 0 0 0 .45  0 0 0 0 .25  0 0 0 .12 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+.bestiary-window > .window-header {
+  background: #0f0c08; border-bottom: 2px solid var(--bz-accent); color: var(--bz-gold-hi);
+  font-family: var(--bz-font-title); letter-spacing: 0.12em; text-transform: uppercase;
+}
+.bestiary-window .window-content { background: var(--bz-texture), radial-gradient(ellipse at top, #231b10, var(--bz-bg) 70%); }
+.bestiary-window .bestiary-head { background: linear-gradient(180deg, rgb(212 169 55 / 0.12), transparent); }
+.bestiary-window .bestiary-title, .bestiary-window .bestiary-name, .bestiary-window .bestiary-cat {
+  font-family: var(--bz-font-title);
+}
+.bestiary-window .bestiary-title { color: var(--bz-gold-hi); text-shadow: 0 2px 6px rgb(0 0 0 / 0.8); }
+.bestiary-window .bestiary-name { color: var(--bz-gold-hi); text-shadow: 0 2px 6px rgb(0 0 0 / 0.7); }
+.bestiary-window .bestiary-cats { background: rgb(0 0 0 / 0.25); }
+.bestiary-window .bestiary-types, .bestiary-window .bestiary-detail {
+  background: linear-gradient(160deg, rgb(58 40 18 / 0.55), rgb(24 15 6 / 0.7)), var(--bz-texture);
+}
+.bestiary-window .bestiary-card { box-shadow: 0 3px 10px rgb(0 0 0 / 0.5); }
+.bestiary-window .bestiary-card-name { font-family: var(--bz-font-title); }
+.bestiary-window .bestiary-portrait { border-width: 3px; }
+.bestiary-window .bestiary-desc, .bestiary-window .bestiary-row dd { color: var(--bz-text); }
+.bestiary-window .bestiary-tag { background: rgb(0 0 0 / 0.25); }
+.bestiary-window input[type="search"], .bestiary-window select { background: rgb(0 0 0 / 0.35); }
+.bestiary-window input[type="search"]:focus, .bestiary-window select:focus { border-color: var(--bz-accent); box-shadow: 0 0 8px var(--bz-accent-soft); outline: none; }
+.bestiary-window button:hover:not(.bestiary-card) { background: #3a2f1d; }
+
+/* Gestor y editor: acentos dorados sobre los colores nativos de Foundry */
+
+/* ==========================================================================
+   Versión web: ajustes de página (el resto del estilo es el del módulo)
+   ========================================================================== */
+html, body { margin: 0; background: #16120d; }
+body { font-family: system-ui, "Segoe UI", sans-serif; font-size: 15px; line-height: 1.4; color: #eadfc4; }
+.bestiary-window { height: 100dvh; }
+.bestiary-window .window-content { height: 100%; }
+.bestiary-window button, .bestiary-window input, .bestiary-window select { font: inherit; padding: 0.3rem 0.6rem; }
+.bestiary-window button { cursor: pointer; border-radius: 4px; }
+.bestiary-window .bestiary-card { padding: 0; }
+.bestiary-window .bestiary-detail p { margin-block: 0; }
+.bw-note { margin: 0.4rem 1rem 0; font-size: 0.8rem; color: var(--bz-muted); }
+@media (max-width: 880px) {
+  .bestiary-window { height: auto; min-height: 100dvh; }
+  .bestiary-window .window-content { height: auto; overflow: visible; }
+  .bestiary-window .bestiary-root { height: auto; }
+  .bestiary-window .bestiary-body { display: block; }
+  .bestiary-window .bestiary-grid, .bestiary-window .bestiary-detail { overflow: visible; }
+  .bestiary-window .bestiary-cards { grid-template-columns: repeat(auto-fill, minmax(7rem, 1fr)); }
+  .bestiary-window .bestiary-search { width: 100%; }
+  .bestiary-window .bestiary-search-wrap { flex: 1 1 100%; }
+}
