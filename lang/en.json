@@ -1,0 +1,315 @@
+{
+  "BEST": {
+    "Name": "Campaign Information",
+    "Menu": {
+      "Name": "Information",
+      "Button": "Information"
+    },
+    "Controls": {
+      "Open": "Campaign information",
+      "Manager": "Information manager"
+    },
+    "Types": {
+      "aberration": "Aberrations",
+      "beast": "Beasts",
+      "celestial": "Celestials",
+      "construct": "Constructs",
+      "dragon": "Dragons",
+      "elemental": "Elementals",
+      "fey": "Fey",
+      "fiend": "Fiends",
+      "giant": "Giants",
+      "humanoid": "Humanoids",
+      "monstrosity": "Monstrosities",
+      "ooze": "Oozes",
+      "plant": "Plants",
+      "undead": "Undead",
+      "other": "Other"
+    },
+    "TypeOne": {
+      "aberration": "Aberration",
+      "beast": "Beast",
+      "celestial": "Celestial",
+      "construct": "Construct",
+      "dragon": "Dragon",
+      "elemental": "Elemental",
+      "fey": "Fey",
+      "fiend": "Fiend",
+      "giant": "Giant",
+      "humanoid": "Humanoid",
+      "monstrosity": "Monstrosity",
+      "ooze": "Ooze",
+      "plant": "Plant",
+      "undead": "Undead",
+      "other": "Other"
+    },
+    "Sizes": {
+      "tiny": "Tiny",
+      "sm": "Small",
+      "med": "Medium",
+      "lg": "Large",
+      "huge": "Huge",
+      "grg": "Gargantuan"
+    },
+    "Sort": {
+      "name-asc": "Name (A–Z)",
+      "name-desc": "Name (Z–A)",
+      "cr-asc": "Difficulty (low to high)",
+      "cr-desc": "Difficulty (high to low)",
+      "order-asc": "Chronological (oldest first)",
+      "order-desc": "Chronological (newest first)"
+    },
+    "States": {
+      "discovered": "Discovered",
+      "unknown": "Unknown (???)",
+      "hidden": "Hidden"
+    },
+    "Window": {
+      "Title": "Information",
+      "AllTypes": "All",
+      "Progress": "Discovered: {found} / {total}",
+      "Count": "{shown} entries",
+      "Search": "Search by name…",
+      "SortBy": "Sort by",
+      "UnknownHint": "You haven't discovered this creature yet.",
+      "NoDescription": "No description yet.",
+      "EmptyAll": "There are no entries in this section yet.",
+      "EmptyFilter": "No creature matches the filter.",
+      "Manage": "Manage information",
+      "Difficulty": "CR",
+      "HiddenGM": "Hidden from players.",
+      "PreviewGM": "Players see it as “???”.",
+      "SelectOne": "Select a creature.",
+      "Extras": "Additional details"
+    },
+    "Manager": {
+      "Title": "Information Manager",
+      "New": "New creature",
+      "NewName": "New entry",
+      "Search": "Filter by name…",
+      "DropHint": "Drag actors, journals or folders here to import them as unknown entries (name, image and, from a journal, the text). Change an entry's state to discover it live.",
+      "Imported": "{count} entries imported.",
+      "NothingImported": "Nothing imported (already there, or not actors?).",
+      "Empty": "No entries in this section yet. Drag documents here or create a new entry.",
+      "Edit": "Edit",
+      "Delete": "Delete",
+      "DeleteConfirm": "Delete the entry “{name}”?",
+      "Count": "{count} entries",
+      "NewIn": "New {section} entry",
+      "DropHintBestiary": "Drag actors (or an actor folder) here to import them with their type, size and CR; journals provide the text. Change an entry's state to discover it live."
+    },
+    "Editor": {
+      "Title": "Edit entry",
+      "Unnamed": "Unnamed creature",
+      "Name": "Name",
+      "Img": "Image",
+      "Browse": "Browse files",
+      "Type": "Creature type",
+      "Size": "Size",
+      "Difficulty": "Difficulty (CR)",
+      "State": "State",
+      "Hint": "Hint (while undiscovered)",
+      "HintPlaceholder": "How is this creature discovered?",
+      "HintHint": "Shown when hovering the unknown entry and in its detail panel.",
+      "Description": "Description",
+      "ActorUuid": "Reference actor (UUID)",
+      "ActorUuidHint": "Optional: just a reference for you; players don't need access to the actor.",
+      "Save": "Save",
+      "Cancel": "Cancel",
+      "SaveError": "Could not save the entry. Check the console (F12).",
+      "Section": "Section",
+      "SectionHint": "Moves the entry to another section (the available fields change).",
+      "Subtitle": "Subtitle",
+      "Order": "Chronological order (year)",
+      "OrderHint": "Number used to order the timeline (can be negative, e.g. -300). Empty = last.",
+      "Extras": "Additional details",
+      "ExtrasHint": "Add any details you like: “Climate”, “Fun fact”, “Rumors”…",
+      "ExtraLabel": "Title",
+      "ExtraValue": "Value",
+      "AddExtra": "Add detail",
+      "ImgScale": "Image scale",
+      "ImgScaleHint": "Zooms the image inside its frame (x0.2 to x3), like a token's scale."
+    },
+    "Notify": {
+      "Saved": "Entry saved."
+    },
+    "Settings": {
+      "MenuName": "Campaign Information",
+      "MenuLabel": "Open the manager",
+      "MenuHint": "Create and edit bestiary, deity, place, character and history entries, and decide which are discovered."
+    },
+    "Cat": {
+      "bestiary": "Bestiary",
+      "deities": "Deities",
+      "places": "Places",
+      "characters": "Characters",
+      "history": "History"
+    },
+    "Groups": {
+      "deities": {
+        "arcana": "Arcana",
+        "death": "Death",
+        "forge": "Forge",
+        "grave": "Grave",
+        "knowledge": "Knowledge",
+        "life": "Life",
+        "light": "Light",
+        "nature": "Nature",
+        "order": "Order",
+        "peace": "Peace",
+        "tempest": "Tempest",
+        "trickery": "Trickery",
+        "war": "War",
+        "twilight": "Twilight",
+        "other": "Other"
+      },
+      "places": {
+        "region": "Regions",
+        "city": "Cities",
+        "town": "Towns & villages",
+        "fortress": "Fortresses",
+        "dungeon": "Dungeons",
+        "ruin": "Ruins",
+        "wild": "Wilderness",
+        "temple": "Temples",
+        "plane": "Planes",
+        "other": "Other"
+      },
+      "characters": {
+        "ally": "Allies",
+        "neutral": "Neutral",
+        "rival": "Rivals",
+        "enemy": "Enemies",
+        "patron": "Patrons",
+        "companion": "Companions",
+        "other": "Other"
+      },
+      "history": {
+        "battle": "Battles",
+        "discovery": "Discoveries",
+        "politics": "Politics",
+        "disaster": "Disasters",
+        "prophecy": "Prophecies",
+        "legend": "Legends",
+        "era": "Eras & ages",
+        "other": "Other"
+      }
+    },
+    "GroupsOne": {
+      "deities": {
+        "arcana": "Arcana",
+        "death": "Death",
+        "forge": "Forge",
+        "grave": "Grave",
+        "knowledge": "Knowledge",
+        "life": "Life",
+        "light": "Light",
+        "nature": "Nature",
+        "order": "Order",
+        "peace": "Peace",
+        "tempest": "Tempest",
+        "trickery": "Trickery",
+        "war": "War",
+        "twilight": "Twilight",
+        "other": "Other"
+      },
+      "places": {
+        "region": "Region",
+        "city": "City",
+        "town": "Town or village",
+        "fortress": "Fortress",
+        "dungeon": "Dungeon",
+        "ruin": "Ruin",
+        "wild": "Wilderness",
+        "temple": "Temple",
+        "plane": "Plane",
+        "other": "Other"
+      },
+      "characters": {
+        "ally": "Ally",
+        "neutral": "Neutral",
+        "rival": "Rival",
+        "enemy": "Enemy",
+        "patron": "Patron",
+        "companion": "Companion",
+        "other": "Other"
+      },
+      "history": {
+        "battle": "Battle",
+        "discovery": "Discovery",
+        "politics": "Politics",
+        "disaster": "Disaster",
+        "prophecy": "Prophecy",
+        "legend": "Legend",
+        "era": "Era or age",
+        "other": "Other"
+      }
+    },
+    "GroupLabel": {
+      "bestiary": "Creature type",
+      "deities": "Domain",
+      "places": "Kind of place",
+      "characters": "Relationship",
+      "history": "Kind of event"
+    },
+    "SubtitlePH": {
+      "bestiary": "",
+      "deities": "e.g. Lady of the Moon",
+      "places": "e.g. The city of a thousand towers",
+      "characters": "e.g. Blacksmith of Phandalin",
+      "history": "e.g. Three hundred years ago"
+    },
+    "Fields": {
+      "deities": {
+        "pantheon": "Pantheon",
+        "alignment": "Alignment",
+        "symbol": "Holy symbol",
+        "followers": "Worshippers",
+        "rites": "Rites & commandments"
+      },
+      "places": {
+        "region": "Region or location",
+        "population": "Population",
+        "ruler": "Government or leader",
+        "landmarks": "Points of interest",
+        "dangers": "Dangers"
+      },
+      "characters": {
+        "occupation": "Occupation",
+        "species": "Species",
+        "affiliation": "Affiliation",
+        "location": "Location",
+        "motivation": "Motivations"
+      },
+      "history": {
+        "date": "Date or age",
+        "place": "Place",
+        "participants": "Participants",
+        "consequences": "Consequences"
+      }
+    },
+    "Transfer": {
+      "Backup": "Export backup",
+      "BackupTip": "Save all entries to a file to move them to another world",
+      "Web": "Export for web",
+      "WebTip": "Create the file for the browser version (no hidden entries, unknown ones masked)",
+      "Import": "Import backup",
+      "ImportTip": "Load a file exported from this module (entries with the same id are overwritten)",
+      "BackupTitle": "Export entries backup",
+      "BackupHint": "All entries, with their states, are saved to a .json file.",
+      "EmbedImages": "Embed images in the file (downscaled to 1024 px; larger file, but independent of world paths)",
+      "WebTitle": "Export for the web version",
+      "WebHint": "Hidden entries are excluded and unknown ones keep only their silhouette, group and hint. Images are embedded, downscaled to 1024 px. Export again when you discover new entries.",
+      "CampaignName": "Campaign name",
+      "Export": "Export",
+      "Preparing": "Preparing the file… may take a while with many images.",
+      "Exported": "File exported: {file}",
+      "WebExported": "File exported: {file}. Put it in the web's data/ folder; the link will be …/index.html?c={slug}",
+      "BadFile": "This file is not a valid export of this module.",
+      "WebFile": "This file is for the web version (intentionally incomplete). Import a full backup instead.",
+      "ImportTitle": "Import entries",
+      "ImportConfirm": "{count} entries will be imported. Existing ones with the same id will be overwritten.",
+      "Imported": "Import done: {added} new, {replaced} overwritten."
+    }
+  }
+}

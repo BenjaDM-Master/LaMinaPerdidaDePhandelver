@@ -1,0 +1,315 @@
+{
+  "BEST": {
+    "Name": "Información de Campaña",
+    "Menu": {
+      "Name": "Información",
+      "Button": "Información"
+    },
+    "Controls": {
+      "Open": "Información de campaña",
+      "Manager": "Gestor de información"
+    },
+    "Types": {
+      "aberration": "Aberraciones",
+      "beast": "Bestias",
+      "celestial": "Celestiales",
+      "construct": "Constructos",
+      "dragon": "Dragones",
+      "elemental": "Elementales",
+      "fey": "Feéricos",
+      "fiend": "Infernales",
+      "giant": "Gigantes",
+      "humanoid": "Humanoides",
+      "monstrosity": "Monstruosidades",
+      "ooze": "Cienos",
+      "plant": "Plantas",
+      "undead": "No muertos",
+      "other": "Otros"
+    },
+    "TypeOne": {
+      "aberration": "Aberración",
+      "beast": "Bestia",
+      "celestial": "Celestial",
+      "construct": "Constructo",
+      "dragon": "Dragón",
+      "elemental": "Elemental",
+      "fey": "Feérico",
+      "fiend": "Infernal",
+      "giant": "Gigante",
+      "humanoid": "Humanoide",
+      "monstrosity": "Monstruosidad",
+      "ooze": "Cieno",
+      "plant": "Planta",
+      "undead": "No muerto",
+      "other": "Otro"
+    },
+    "Sizes": {
+      "tiny": "Diminuto",
+      "sm": "Pequeño",
+      "med": "Mediano",
+      "lg": "Grande",
+      "huge": "Enorme",
+      "grg": "Gargantuesco"
+    },
+    "Sort": {
+      "name-asc": "Nombre (A–Z)",
+      "name-desc": "Nombre (Z–A)",
+      "cr-asc": "Dificultad (menor a mayor)",
+      "cr-desc": "Dificultad (mayor a menor)",
+      "order-asc": "Cronológico (antiguo a reciente)",
+      "order-desc": "Cronológico (reciente a antiguo)"
+    },
+    "States": {
+      "discovered": "Descubierta",
+      "unknown": "Desconocida (???)",
+      "hidden": "Oculta"
+    },
+    "Window": {
+      "Title": "Información",
+      "AllTypes": "Todas",
+      "Progress": "Descubiertas: {found} / {total}",
+      "Count": "{shown} fichas",
+      "Search": "Buscar por nombre…",
+      "SortBy": "Ordenar por",
+      "UnknownHint": "Aún no has descubierto a esta criatura.",
+      "NoDescription": "Sin descripción todavía.",
+      "EmptyAll": "Aún no hay fichas en esta sección.",
+      "EmptyFilter": "Ninguna criatura coincide con el filtro.",
+      "Manage": "Gestionar información",
+      "Difficulty": "VD",
+      "HiddenGM": "Oculta a los jugadores.",
+      "PreviewGM": "Los jugadores la ven como «???».",
+      "SelectOne": "Selecciona una criatura.",
+      "Extras": "Datos adicionales"
+    },
+    "Manager": {
+      "Title": "Gestor de Información",
+      "New": "Nueva criatura",
+      "NewName": "Nueva ficha",
+      "Search": "Filtrar por nombre…",
+      "DropHint": "Arrastra aquí actores, diarios o carpetas para importarlos como fichas desconocidas (nombre, imagen y, de un diario, el texto). Cambia el estado de una ficha para descubrirla en vivo.",
+      "Imported": "{count} fichas importadas.",
+      "NothingImported": "No se importó nada (¿ya estaban o no son actores?).",
+      "Empty": "Aún no hay fichas en esta sección. Arrastra documentos aquí o crea una ficha nueva.",
+      "Edit": "Editar",
+      "Delete": "Eliminar",
+      "DeleteConfirm": "¿Eliminar la ficha «{name}»?",
+      "Count": "{count} fichas",
+      "NewIn": "Nueva ficha de {section}",
+      "DropHintBestiary": "Arrastra aquí actores (o una carpeta de actores) para importarlos con su tipo, tamaño y VD; los diarios aportan el texto. Cambia el estado de una ficha para descubrirla en vivo."
+    },
+    "Editor": {
+      "Title": "Editar ficha",
+      "Unnamed": "Criatura sin nombre",
+      "Name": "Nombre",
+      "Img": "Imagen",
+      "Browse": "Examinar archivos",
+      "Type": "Tipo de criatura",
+      "Size": "Tamaño",
+      "Difficulty": "Dificultad (VD)",
+      "State": "Estado",
+      "Hint": "Pista (si está sin descubrir)",
+      "HintPlaceholder": "¿Cómo se descubre esta criatura?",
+      "HintHint": "Se muestra al pasar el cursor sobre la ficha desconocida y en su detalle.",
+      "Description": "Descripción",
+      "ActorUuid": "Actor de referencia (UUID)",
+      "ActorUuidHint": "Opcional: solo sirve de referencia para ti; los jugadores no necesitan acceso al actor.",
+      "Save": "Guardar",
+      "Cancel": "Cancelar",
+      "SaveError": "No se pudo guardar la ficha. Revisa la consola (F12).",
+      "Section": "Sección",
+      "SectionHint": "Mueve la ficha a otra sección (cambian los campos disponibles).",
+      "Subtitle": "Subtítulo",
+      "Order": "Orden cronológico (año)",
+      "OrderHint": "Número para ordenar la línea del tiempo (puede ser negativo, p. ej. -300). Vacío = al final.",
+      "Extras": "Datos adicionales",
+      "ExtrasHint": "Añade los datos que quieras: «Clima», «Dato curioso», «Rumores»…",
+      "ExtraLabel": "Título",
+      "ExtraValue": "Valor",
+      "AddExtra": "Añadir dato",
+      "ImgScale": "Escala de la imagen",
+      "ImgScaleHint": "Amplía la imagen dentro del marco (de x0,2 a x3), como la escala de un token."
+    },
+    "Notify": {
+      "Saved": "Ficha guardada."
+    },
+    "Settings": {
+      "MenuName": "Información de Campaña",
+      "MenuLabel": "Abrir el gestor",
+      "MenuHint": "Crea y edita fichas de bestiario, deidades, lugares, personajes e historia, y decide cuáles están descubiertas."
+    },
+    "Cat": {
+      "bestiary": "Bestiario",
+      "deities": "Deidades",
+      "places": "Lugares",
+      "characters": "Personajes",
+      "history": "Historia"
+    },
+    "Groups": {
+      "deities": {
+        "arcana": "Arcano",
+        "death": "Muerte",
+        "forge": "Forja",
+        "grave": "Tumba",
+        "knowledge": "Conocimiento",
+        "life": "Vida",
+        "light": "Luz",
+        "nature": "Naturaleza",
+        "order": "Orden",
+        "peace": "Paz",
+        "tempest": "Tormenta",
+        "trickery": "Engaño",
+        "war": "Guerra",
+        "twilight": "Crepúsculo",
+        "other": "Otros"
+      },
+      "places": {
+        "region": "Regiones",
+        "city": "Ciudades",
+        "town": "Pueblos y aldeas",
+        "fortress": "Fortalezas",
+        "dungeon": "Mazmorras",
+        "ruin": "Ruinas",
+        "wild": "Naturaleza",
+        "temple": "Templos",
+        "plane": "Planos",
+        "other": "Otros"
+      },
+      "characters": {
+        "ally": "Aliados",
+        "neutral": "Neutrales",
+        "rival": "Rivales",
+        "enemy": "Enemigos",
+        "patron": "Patrones",
+        "companion": "Compañeros",
+        "other": "Otros"
+      },
+      "history": {
+        "battle": "Batallas",
+        "discovery": "Descubrimientos",
+        "politics": "Política",
+        "disaster": "Desastres",
+        "prophecy": "Profecías",
+        "legend": "Leyendas",
+        "era": "Eras y épocas",
+        "other": "Otros"
+      }
+    },
+    "GroupsOne": {
+      "deities": {
+        "arcana": "Arcano",
+        "death": "Muerte",
+        "forge": "Forja",
+        "grave": "Tumba",
+        "knowledge": "Conocimiento",
+        "life": "Vida",
+        "light": "Luz",
+        "nature": "Naturaleza",
+        "order": "Orden",
+        "peace": "Paz",
+        "tempest": "Tormenta",
+        "trickery": "Engaño",
+        "war": "Guerra",
+        "twilight": "Crepúsculo",
+        "other": "Otros"
+      },
+      "places": {
+        "region": "Región",
+        "city": "Ciudad",
+        "town": "Pueblo o aldea",
+        "fortress": "Fortaleza",
+        "dungeon": "Mazmorra",
+        "ruin": "Ruina",
+        "wild": "Naturaleza",
+        "temple": "Templo",
+        "plane": "Plano",
+        "other": "Otro"
+      },
+      "characters": {
+        "ally": "Aliado",
+        "neutral": "Neutral",
+        "rival": "Rival",
+        "enemy": "Enemigo",
+        "patron": "Patrón",
+        "companion": "Compañero",
+        "other": "Otro"
+      },
+      "history": {
+        "battle": "Batalla",
+        "discovery": "Descubrimiento",
+        "politics": "Política",
+        "disaster": "Desastre",
+        "prophecy": "Profecía",
+        "legend": "Leyenda",
+        "era": "Era o época",
+        "other": "Otro"
+      }
+    },
+    "GroupLabel": {
+      "bestiary": "Tipo de criatura",
+      "deities": "Dominio",
+      "places": "Tipo de lugar",
+      "characters": "Relación",
+      "history": "Tipo de acontecimiento"
+    },
+    "SubtitlePH": {
+      "bestiary": "",
+      "deities": "p. ej. Señora de la Luna",
+      "places": "p. ej. La ciudad de las mil torres",
+      "characters": "p. ej. Herrero de Phandalin",
+      "history": "p. ej. Hace trescientos años"
+    },
+    "Fields": {
+      "deities": {
+        "pantheon": "Panteón",
+        "alignment": "Alineamiento",
+        "symbol": "Símbolo sagrado",
+        "followers": "Adoradores",
+        "rites": "Ritos y mandamientos"
+      },
+      "places": {
+        "region": "Región o ubicación",
+        "population": "Población",
+        "ruler": "Gobierno o líder",
+        "landmarks": "Lugares de interés",
+        "dangers": "Peligros"
+      },
+      "characters": {
+        "occupation": "Ocupación",
+        "species": "Especie",
+        "affiliation": "Afiliación",
+        "location": "Ubicación",
+        "motivation": "Motivaciones"
+      },
+      "history": {
+        "date": "Fecha o época",
+        "place": "Lugar",
+        "participants": "Participantes",
+        "consequences": "Consecuencias"
+      }
+    },
+    "Transfer": {
+      "Backup": "Exportar copia",
+      "BackupTip": "Guarda todas las fichas en un archivo para llevarlas a otro mundo",
+      "Web": "Exportar para la web",
+      "WebTip": "Genera el archivo de la versión de navegador (sin fichas ocultas ni datos de las desconocidas)",
+      "Import": "Importar copia",
+      "ImportTip": "Carga un archivo exportado desde este módulo (las fichas con el mismo identificador se sobrescriben)",
+      "BackupTitle": "Exportar copia de las fichas",
+      "BackupHint": "Se guardan todas las fichas, con sus estados, en un archivo .json.",
+      "EmbedImages": "Incluir las imágenes dentro del archivo (se reducen a 1024 px; pesa más, pero no dependen de rutas del mundo)",
+      "WebTitle": "Exportar para la versión web",
+      "WebHint": "Se excluyen las fichas ocultas y de las desconocidas solo se conserva la silueta, el grupo y la pista. Las imágenes se incrustan reducidas a 1024 px. Vuelve a exportar cuando descubras fichas nuevas.",
+      "CampaignName": "Nombre de la campaña",
+      "Export": "Exportar",
+      "Preparing": "Preparando el archivo… puede tardar si hay muchas imágenes.",
+      "Exported": "Archivo exportado: {file}",
+      "WebExported": "Archivo exportado: {file}. Súbelo a la carpeta data/ de la web; el enlace será …/index.html?c={slug}",
+      "BadFile": "El archivo no es una exportación válida de este módulo.",
+      "WebFile": "Este archivo es para la versión web (incompleto a propósito). Importa una copia completa.",
+      "ImportTitle": "Importar fichas",
+      "ImportConfirm": "Se van a importar {count} fichas. Las que ya existan con el mismo identificador se sobrescribirán.",
+      "Imported": "Importación lista: {added} nuevas, {replaced} sobrescritas."
+    }
+  }
+}
