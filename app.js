@@ -17,7 +17,8 @@ const L = get, F = game.i18n.format;
 document.documentElement.lang = lang;
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const PLACEHOLDER = "data:image/svg+xml;utf8," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="#2c2418"/><circle cx="50" cy="38" r="16" fill="#a99d82"/><path d="M20 90c0-22 14-34 30-34s30 12 30 34z" fill="#a99d82"/></svg>');
+const themeVar = (name, fallback) => getComputedStyle(document.querySelector(".bestiary-window") ?? document.body).getPropertyValue(name).trim() || fallback; // colores del tema (styles.css)
+const PLACEHOLDER = "data:image/svg+xml;utf8," + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="${themeVar("--bz-panel-2", "#2c2418")}"/><circle cx="50" cy="38" r="16" fill="${themeVar("--bz-muted", "#a99d82")}"/><path d="M20 90c0-22 14-34 30-34s30 12 30 34z" fill="${themeVar("--bz-muted", "#a99d82")}"/></svg>`);
 const imgOf = e => (/^(data:|https?:)/.test(e.img) ? e.img : PLACEHOLDER); // las rutas locales de Foundry no existen aquí
 const isShown = e => e.state === "discovered";
 

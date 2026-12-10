@@ -5,6 +5,7 @@ Página estática de solo lectura para tus jugadores: no necesitan cuenta ni abr
 ## Cómo publicarla
 1. En Foundry: Gestor de Información → **Exportar para la web**. Pon el nombre de la campaña; se descarga `<nombre>.json` con las imágenes incrustadas.
 2. Copia ese archivo dentro de la carpeta `data/` de esta carpeta `web/`.
+   Al exportar también se descarga **`styles.css`**, con el tema que tengas activo en Foundry (el propio o el de Carolingian UI): reemplaza con él el `styles.css` de esta carpeta. Si no cambiaste de tema, no hace falta volver a subirlo.
 3. Sube **toda la carpeta `web/`** a cualquier alojamiento estático (GitHub Pages, Netlify, Cloudflare Pages…). Necesita servirse por http(s): abrir `index.html` con doble clic no funciona.
 4. Enlace para los jugadores: `https://tu-sitio/index.html?c=<nombre>` (el nombre es el del archivo sin `.json`). Sin `?c=` se carga `data/default.json`. Una campaña = un archivo; puedes tener varios en `data/`.
 
